@@ -1,0 +1,13 @@
+device,dataset,CNN,HDC
+iPhone,digits,99.44,88.89
+iPhone,mnist,99.7,76.6
+iPhone,cifar10,89.4,28.6
+iPhone,cifar100,60.5,10.8
+iPad,digits,99.44,88.89
+iPad,mnist,99.7,76.6
+iPad,cifar10,89.4,28.6
+iPad,cifar100,60.5,10.8
+Watch,digits,99.44,88.89
+Watch,mnist,99.7,76.6
+Watch,cifar10,89.4,28.6
+Watch,cifar100,60.6,10.8

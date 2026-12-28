@@ -1,0 +1,8 @@
+# device: Apple Watch watchOS 26.2
+dataset,model,unit,batch,minute,battery_pct,passes,images,elapsed_s
+mnist,HDC,ane,256,0,90,0,0,1
+mnist,HDC,ane,256,1,90,3133,3133440,60
+mnist,HDC,ane,256,2,90,6378,6378496,120
+mnist,HDC,ane,256,3,90,9626,9626880,180
+mnist,HDC,ane,256,4,90,12854,12854528,240
+mnist,HDC,ane,256,5,90,16178,16178432,300

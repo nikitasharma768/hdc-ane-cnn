@@ -5,14 +5,18 @@ CNNModels/
 *.mlmodel
 *.pt
 
-# Datasets
+# Datasets and exported test sets
 data/
+Datasets/
+DimSweep/
 *.data
 *.npy
+*.f32
+*.i32
+*.zip
 *.csv
 !results/**/*.csv
 NonLinear/
-NonLinear.zip
 __MACOSX/
 
 # Build output
@@ -22,8 +26,10 @@ bench
 # Python
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 
 # Mac and Xcode
 .DS_Store
 xcuserdata/
 DerivedData/
+*.xcappdata
